@@ -280,7 +280,7 @@ function viewToday(){
   if(per.length){ h+='<div class="group-label">Berkala, jatah hari ini</div>'+per.map(function(t){return taskBtn(t,selDay);}).join(''); }
   h+='<div class="group-label">Setiap hari</div>'+daily.map(function(t){return taskBtn(t,selDay);}).join('');
   h+='</section>';
-  h+='<section class="card remind"><h2>Jangan lupa</h2><ul>'+REMINDERS.map(function(r){return '<li>'+r+'</li>';}).join('')+'</ul></section>';
+  h+='<section class="card remind"><h2>Catatan penting</h2><ul>'+REMINDERS.map(function(r){return '<li>'+r+'</li>';}).join('')+'</ul></section>';
   return h;
 }
 function viewWeek(){
